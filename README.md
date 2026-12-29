@@ -27,6 +27,8 @@ OAI: official action indicated. VAI: voluntary action indicated.
 FDAgent covers inspections, Form 483s, warning letters, recalls, approvals and device clearances for drugs, biologics and medical devices. It's independent and isn't part of FDA. A free account includes 3 questions in all, and [paid plans](#free-pro-and-team) start at $40 a month.
 
 ## Add FDAgent to your app
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-fdagent-fdagent-mcp-9cf8996b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-fdagent-fdagent-mcp-9cf8996b)
+
 
 Click the arrow beside your app to see every step. This is the address to paste when a step asks for it:
 
